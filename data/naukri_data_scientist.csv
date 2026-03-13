@@ -1,0 +1,61 @@
+id,job_title,skills,city,salary_min,salary_max,experience_min,experience_max,company,sector,posted_date,source,ai_tool_mentions
+DS001,Data Scientist,"Python,Scikit-learn,Pandas,NumPy,SQL",Bengaluru,900000,1600000,2,5,Infosys,IT,2024-11-01,naukri,6
+DS002,Data Scientist,"Python,TensorFlow,Keras,Computer Vision,OpenCV",Mumbai,1000000,1900000,3,7,TCS,IT,2024-11-01,naukri,7
+DS003,Senior Data Scientist,"Python,PyTorch,NLP,HuggingFace,MLflow",Hyderabad,1500000,2800000,5,10,Wipro,IT,2024-11-02,naukri,9
+DS004,Data Scientist,"R,Python,Statistics,A/B Testing,Tableau",Bengaluru,1100000,2000000,3,6,Flipkart,E-Commerce,2024-11-02,naukri,5
+DS005,Data Scientist,"Python,XGBoost,LightGBM,Feature Engineering,AWS SageMaker",Bengaluru,1400000,2500000,4,8,PhonePe,Fintech,2024-11-03,naukri,7
+DS006,Data Scientist,"SQL,Python,Spark,Hadoop,Power BI",Chennai,900000,1700000,2,6,Zoho,IT,2024-11-03,naukri,4
+DS007,ML Engineer,"Python,Kubernetes,Docker,TensorFlow Serving,Ray",Bengaluru,1600000,2900000,4,9,Google,IT,2024-11-04,naukri,10
+DS008,Data Scientist,"Python,Prophet,ARIMA,Time Series,Plotly",Pune,950000,1800000,2,6,Bajaj Finserv,Finance,2024-11-04,naukri,5
+DS009,Data Scientist,"Python,NLP,BERT,SpaCy,Text Classification",Delhi NCR,1100000,2100000,3,7,Paytm,Fintech,2024-11-05,naukri,8
+DS010,Data Analyst,"SQL,Python,Tableau,Power BI,Excel",Mumbai,700000,1300000,1,4,HDFC Bank,Finance,2024-11-05,naukri,3
+DS011,Data Scientist,"Python,Recommendation Systems,Collaborative Filtering,Spark",Bengaluru,1300000,2400000,3,8,Amazon,E-Commerce,2024-11-06,naukri,7
+DS012,Data Scientist,"Python,Reinforcement Learning,Stable Baselines,Gym,PyTorch",Hyderabad,1600000,3000000,5,10,Microsoft,IT,2024-11-06,naukri,10
+DS013,Data Scientist,"Python,MLflow,Feast,Airflow,AWS",Bengaluru,1400000,2600000,4,8,Razorpay,Fintech,2024-11-07,naukri,8
+DS014,Business Analyst - Data,"SQL,Python,Looker,Google Analytics,Mixpanel",Mumbai,800000,1500000,2,5,OYO,E-Commerce,2024-11-07,naukri,3
+DS015,Data Scientist,"Python,Demand Forecasting,SKU Optimization,Pandas,SQL",Mumbai,1100000,2000000,3,6,Reliance Retail,E-Commerce,2024-11-08,naukri,5
+DS016,Data Scientist,"Python,GANs,Diffusion Models,Stable Diffusion,PyTorch",Bengaluru,1800000,3200000,4,9,Adobe,IT,2024-11-08,naukri,10
+DS017,Data Scientist,"Python,SQL,Credit Scoring,Logistic Regression,SAS",Pune,1000000,1800000,3,7,ICICI Bank,Finance,2024-11-09,naukri,4
+DS018,Data Scientist,"Python,Fraud Detection,Anomaly Detection,Isolation Forest",Mumbai,1200000,2200000,3,7,Visa,Finance,2024-11-09,naukri,6
+DS019,Data Scientist,"R,SAS,Clinical Trials,Biostatistics,CDISC",Hyderabad,1100000,2000000,3,7,Dr Reddy's,Pharma,2024-11-10,naukri,3
+DS020,Data Scientist,"Python,LLM,RAG,LangChain,Vector DB",Bengaluru,1700000,3000000,3,8,Sarvam AI,AI/ML,2024-11-10,naukri,12
+DS021,Data Scientist,"Python,Causal Inference,DoWhy,EconML,A/B Testing",Bengaluru,1400000,2600000,4,8,Swiggy,E-Commerce,2024-11-11,naukri,6
+DS022,Data Scientist,"Python,Graph Neural Networks,Neo4j,NetworkX,PyTorch",Bengaluru,1600000,2800000,4,9,LinkedIn,IT,2024-11-11,naukri,8
+DS023,Data Scientist,"SQL,Python,Tableau,Funnel Analysis,Cohort Analysis",Bengaluru,1000000,1900000,2,6,Meesho,E-Commerce,2024-11-12,naukri,4
+DS024,ML Research Scientist,"Python,PyTorch,Research Papers,Transformers,RLHF",Bengaluru,2000000,3500000,5,12,Google DeepMind,AI/ML,2024-11-12,naukri,12
+DS025,Data Scientist,"Python,Epidemiology,Disease Modeling,R,ggplot2",Mumbai,1000000,1800000,3,7,Apollo Hospitals,Healthcare,2024-11-13,naukri,5
+DS026,Data Scientist,"Python,Satellite Imagery,GDAL,Rasterio,GeoPandas",Hyderabad,1200000,2200000,3,7,Esri India,IT,2024-11-13,naukri,6
+DS027,Data Scientist,"Python,Spark,Databricks,Delta Lake,dbt",Bengaluru,1500000,2700000,4,9,Atlassian,IT,2024-11-14,naukri,7
+DS028,Data Scientist,"Python,Supply Chain,Operations Research,PuLP,SciPy",Pune,1000000,1900000,3,7,Mahindra,Manufacturing,2024-11-14,naukri,4
+DS029,Data Scientist,"Python,Transformer Models,Fine-tuning,LoRA,QLoRA",Bengaluru,1900000,3300000,4,9,Krutrim AI,AI/ML,2024-11-15,naukri,12
+DS030,Data Analyst,"SQL,Python,QuickSight,Redshift,ETL",Hyderabad,750000,1400000,1,4,Amazon,E-Commerce,2024-11-15,naukri,3
+DS031,Data Scientist,"Python,Attribution Modeling,Google Analytics,dbt,BigQuery",Bengaluru,1200000,2200000,3,6,Nykaa,E-Commerce,2024-11-16,naukri,5
+DS032,Data Scientist,"Python,Churn Prediction,Survival Analysis,CRM,Salesforce",Mumbai,1100000,2000000,3,6,Jio,Telecom,2024-11-16,naukri,5
+DS033,Data Scientist,"Python,Real Estate Analytics,Geospatial,Folium,SQL",Bengaluru,1000000,1900000,2,6,NoBroker,E-Commerce,2024-11-17,naukri,4
+DS034,Data Scientist,"Python,Personalization,Multi-armed Bandit,Thompson Sampling",Bengaluru,1400000,2600000,4,8,Hotstar,E-Commerce,2024-11-17,naukri,7
+DS035,AI Product Scientist,"Python,Product Analytics,LLM Evaluation,Prompt Eng,SQL",Bengaluru,1600000,2900000,4,9,Freshworks,IT,2024-11-18,naukri,10
+DS036,Data Scientist,"Python,Social Media Analytics,Sentiment Analysis,VADER",Delhi NCR,950000,1700000,2,5,WPP,IT,2024-11-18,naukri,5
+DS037,Data Scientist,"Python,Energy Forecasting,LSTM,Smart Grid,IoT",Ahmedabad,1000000,1800000,3,7,Adani,Manufacturing,2024-11-19,naukri,5
+DS038,Quant Data Scientist,"Python,R,Algorithmic Trading,QuantLib,Monte Carlo",Mumbai,1700000,3000000,4,9,Goldman Sachs,Finance,2024-11-19,naukri,7
+DS039,Data Scientist,"Python,Customer Segmentation,K-Means,RFM Analysis,SQL",Bengaluru,1000000,1900000,2,6,Cred,Fintech,2024-11-20,naukri,5
+DS040,Data Scientist,"Python,Route Optimization,OR-Tools,Geospatial,Maps API",Bengaluru,1300000,2400000,3,8,Dunzo,E-Commerce,2024-11-20,naukri,5
+DS041,Data Scientist,"Python,OCR,Document AI,Tesseract,LayoutLM",Mumbai,1200000,2200000,3,7,Perfios,Fintech,2024-11-21,naukri,8
+DS042,Data Scientist,"Python,Price Optimization,Elasticity Modeling,SQL,Tableau",Mumbai,1100000,2000000,3,6,MakeMyTrip,E-Commerce,2024-11-21,naukri,5
+DS043,Data Scientist,"Python,Healthcare NLP,Clinical NLP,MedNER,SNOMED",Bengaluru,1300000,2400000,3,8,Manipal Health,Healthcare,2024-11-22,naukri,7
+DS044,Data Scientist,"Python,AgriTech,Crop Prediction,Remote Sensing,TensorFlow",Hyderabad,1000000,1800000,3,7,AgNext,IT,2024-11-22,naukri,6
+DS045,Junior Data Scientist,"Python,SQL,Statistics,Pandas,Scikit-learn",Jaipur,600000,1100000,0,2,Wipro,IT,2024-11-23,naukri,3
+DS046,Junior Data Scientist,"Python,NumPy,Matplotlib,Seaborn,SQL",Indore,550000,1000000,0,2,Cognizant,IT,2024-11-23,naukri,3
+DS047,Data Scientist,"Python,Safety AI,Content Moderation,NSFW,Hate Detection",Mumbai,1400000,2600000,3,7,ShareChat,IT,2024-11-24,naukri,8
+DS048,Data Scientist,"Python,Voice AI,ASR,TTS,Wav2Vec",Bengaluru,1500000,2700000,4,8,Sarvam AI,AI/ML,2024-11-24,naukri,10
+DS049,Data Scientist,"SQL,Python,AdTech,RTB,Programmatic,Looker",Bengaluru,1200000,2200000,3,7,InMobi,IT,2024-11-25,naukri,5
+DS050,Data Scientist,"Python,FinTech,Credit Risk,Model Risk Management,Basel",Mumbai,1400000,2500000,4,9,Kotak Mahindra,Finance,2024-11-25,naukri,5
+DS051,Data Scientist,"Python,Generative AI,Stable Diffusion,ControlNet,ComfyUI",Bengaluru,1800000,3200000,4,9,InMobi,IT,2024-11-26,naukri,11
+DS052,Data Scientist,"Python,Multimodal AI,Vision Language Models,LLaVA,CLIP",Bengaluru,2000000,3500000,5,10,Google,IT,2024-11-26,naukri,12
+DS053,Data Scientist,"Python,Retail Analytics,Market Basket,Apriori,SQL",Chennai,900000,1700000,2,5,Tata Retail,E-Commerce,2024-11-27,naukri,4
+DS054,Data Scientist,"Python,Game Analytics,Player Segmentation,Retention,SQL",Bengaluru,1200000,2200000,3,6,MPL,E-Commerce,2024-11-27,naukri,5
+DS055,Data Scientist,"Python,Geospatial Analytics,PostGIS,QGIS,Folium",Pune,1000000,1900000,2,6,MapMyIndia,IT,2024-11-28,naukri,4
+DS056,Data Scientist,"Python,LLM Ops,LangSmith,Weave,Arize Phoenix",Bengaluru,1700000,3000000,4,8,Sarvam AI,AI/ML,2024-11-28,naukri,12
+DS057,Data Scientist,"Python,Computer Vision,YOLOv8,Detectron2,TensorRT",Hyderabad,1400000,2600000,3,8,Qualcomm,IT,2024-11-29,naukri,9
+DS058,Data Scientist,"R,Python,Bayesian Statistics,Stan,PyMC",Mumbai,1100000,2100000,3,7,CRISIL,Finance,2024-11-29,naukri,4
+DS059,Data Scientist,"Python,EdTech Analytics,Learning Pathways,SQL,Tableau",Bengaluru,1000000,1900000,2,6,Byju's,E-Commerce,2024-11-30,naukri,4
+DS060,Principal Data Scientist,"Python,MLOps,Kubeflow,Feast,Seldon,Team Leadership",Bengaluru,2500000,4500000,8,15,Microsoft,IT,2024-11-30,naukri,10
