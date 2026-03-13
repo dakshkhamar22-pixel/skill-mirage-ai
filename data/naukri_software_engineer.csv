@@ -1,0 +1,61 @@
+id,job_title,skills,city,salary_min,salary_max,experience_min,experience_max,company,sector,posted_date,source,ai_tool_mentions
+SE001,Software Engineer,"Python,Django,REST API,PostgreSQL,Git",Bengaluru,800000,1400000,2,5,Infosys,IT,2024-11-01,naukri,1
+SE002,Software Engineer,"Java,Spring Boot,Microservices,Kafka,AWS",Mumbai,900000,1600000,3,7,TCS,IT,2024-11-01,naukri,2
+SE003,Senior Software Engineer,"React,Node.js,TypeScript,MongoDB,Docker",Hyderabad,1200000,2200000,4,8,Wipro,IT,2024-11-02,naukri,3
+SE004,Software Engineer,"C++,STL,Linux,Embedded Systems,RTOS",Pune,700000,1200000,2,6,Bosch,Manufacturing,2024-11-02,naukri,0
+SE005,Full Stack Developer,"React,Node.js,GraphQL,AWS,Redis",Bengaluru,1000000,1800000,3,6,Razorpay,Fintech,2024-11-03,naukri,2
+SE006,Software Engineer,"Python,Machine Learning,TensorFlow,SQL,Pandas",Chennai,850000,1500000,2,5,Zoho,IT,2024-11-03,naukri,5
+SE007,Backend Engineer,"Go,gRPC,Kubernetes,PostgreSQL,Redis",Bengaluru,1400000,2400000,4,8,Flipkart,E-Commerce,2024-11-04,naukri,3
+SE008,Software Engineer,"PHP,Laravel,MySQL,Vue.js,Linux",Jaipur,500000,900000,1,4,HCL,IT,2024-11-04,naukri,1
+SE009,Software Engineer,"Java,Android SDK,Kotlin,Firebase,REST API",Delhi NCR,800000,1400000,2,5,Paytm,Fintech,2024-11-05,naukri,2
+SE010,DevOps Engineer,"Jenkins,Docker,Kubernetes,Terraform,AWS",Hyderabad,1100000,2000000,3,7,Tech Mahindra,IT,2024-11-05,naukri,4
+SE011,Software Engineer,"Python,Flask,Celery,RabbitMQ,MySQL",Ahmedabad,600000,1100000,1,4,Jio,Telecom,2024-11-06,naukri,2
+SE012,Senior Software Engineer,"Scala,Apache Spark,Hadoop,Hive,Kafka",Bengaluru,1600000,2800000,5,10,Swiggy,E-Commerce,2024-11-06,naukri,4
+SE013,Software Engineer,"Ruby on Rails,PostgreSQL,Redis,Sidekiq,AWS",Pune,900000,1600000,2,6,ThoughtWorks,IT,2024-11-07,naukri,1
+SE014,Software Engineer,"JavaScript,React,Redux,Node.js,MongoDB",Kolkata,600000,1100000,1,4,Cognizant,IT,2024-11-07,naukri,2
+SE015,Software Engineer,"C#,.NET Core,Azure,SQL Server,Blazor",Mumbai,900000,1600000,3,6,Accenture,IT,2024-11-08,naukri,3
+SE016,Embedded Software Engineer,"C,AUTOSAR,CAN Bus,MATLAB,Simulink",Chennai,800000,1400000,3,7,Tata Elxsi,Auto,2024-11-08,naukri,0
+SE017,Software Engineer,"Python,FastAPI,SQLAlchemy,Alembic,Celery",Bengaluru,950000,1700000,2,5,Meesho,E-Commerce,2024-11-09,naukri,3
+SE018,Cloud Engineer,"AWS,GCP,Terraform,Ansible,Python",Hyderabad,1200000,2200000,4,8,Deloitte,IT,2024-11-09,naukri,4
+SE019,Software Engineer,"Kotlin,Spring Boot,Kubernetes,Postgres,gRPC",Bengaluru,1100000,2000000,3,7,Ola,E-Commerce,2024-11-10,naukri,2
+SE020,Software Engineer,"Java,Hibernate,Spring MVC,Oracle,Maven",Noida,700000,1300000,2,5,IBM,IT,2024-11-10,naukri,1
+SE021,Software Engineer,"Python,Django,Celery,ElasticSearch,AWS",Bengaluru,1000000,1800000,3,6,Urban Company,E-Commerce,2024-11-11,naukri,3
+SE022,iOS Developer,"Swift,Objective-C,Xcode,Core Data,REST API",Mumbai,1000000,1800000,3,7,Dream11,E-Commerce,2024-11-11,naukri,2
+SE023,Software Engineer,"JavaScript,TypeScript,Angular,Node.js,MySQL",Chandigarh,600000,1100000,1,4,Persistent Systems,IT,2024-11-12,naukri,1
+SE024,Software Engineer,"Python,Data Engineering,Apache Airflow,dbt,Snowflake",Bengaluru,1200000,2200000,3,7,PhonePe,Fintech,2024-11-12,naukri,5
+SE025,Software Engineer,"Java,Kafka,Flink,ClickHouse,Kubernetes",Hyderabad,1300000,2300000,4,8,Microsoft,IT,2024-11-13,naukri,4
+SE026,Software Engineer,"Python,Rust,Systems Programming,Linux,Git",Bengaluru,1400000,2500000,4,9,Google,IT,2024-11-13,naukri,5
+SE027,Software Engineer,"Vue.js,Python,Django,PostgreSQL,Docker",Indore,550000,1000000,1,3,Persistent Systems,IT,2024-11-14,naukri,1
+SE028,QA Automation Engineer,"Selenium,Python,Pytest,Jenkins,REST Assured",Pune,700000,1300000,2,5,Mphasis,IT,2024-11-14,naukri,2
+SE029,Software Engineer,"Golang,Microservices,Redis,Postgres,Prometheus",Bengaluru,1500000,2600000,4,9,Zepto,E-Commerce,2024-11-15,naukri,4
+SE030,Software Engineer,"Java,Android,Retrofit,Room DB,Jetpack Compose",Delhi NCR,900000,1700000,2,6,MakeMyTrip,E-Commerce,2024-11-15,naukri,2
+SE031,Software Engineer,"Python,Django,AWS Lambda,DynamoDB,Cognito",Bengaluru,1100000,2000000,3,7,Freshworks,IT,2024-11-16,naukri,4
+SE032,Software Engineer,"Node.js,Express,Prisma,PostgreSQL,Redis",Coimbatore,600000,1100000,1,4,Zoho,IT,2024-11-16,naukri,2
+SE033,Platform Engineer,"Kubernetes,Helm,Prometheus,Grafana,Python",Hyderabad,1400000,2500000,5,10,Amazon,E-Commerce,2024-11-17,naukri,5
+SE034,Software Engineer,"React Native,JavaScript,Redux,Firebase,Node.js",Bengaluru,1000000,1800000,2,6,Navi,Fintech,2024-11-17,naukri,3
+SE035,Software Engineer,"C++,OpenCV,Computer Vision,CUDA,Python",Bengaluru,1300000,2200000,3,7,NVIDIA,IT,2024-11-18,naukri,6
+SE036,Software Engineer,"Java,Spring Boot,OAuth2,JWT,MySQL",Nagpur,600000,1100000,1,4,L&T Infotech,IT,2024-11-18,naukri,1
+SE037,Software Engineer,"Python,FastAPI,LangChain,OpenAI API,Pinecone",Bengaluru,1500000,2800000,3,7,Sarvam AI,AI/ML,2024-11-19,naukri,9
+SE038,Site Reliability Engineer,"Python,Kubernetes,Terraform,PagerDuty,AWS",Mumbai,1600000,2800000,5,10,Groww,Fintech,2024-11-19,naukri,4
+SE039,Software Engineer,"Java,Spring Cloud,Eureka,Feign,Zipkin",Chennai,900000,1600000,3,6,Hexaware,IT,2024-11-20,naukri,2
+SE040,Software Engineer,"Elixir,Phoenix,PostgreSQL,RabbitMQ,Docker",Bengaluru,1200000,2200000,3,8,Shaadi.com,E-Commerce,2024-11-20,naukri,2
+SE041,Software Engineer,"Python,Django,NLP,SpaCy,HuggingFace",Bengaluru,1300000,2400000,3,7,Yellow.ai,AI/ML,2024-11-21,naukri,8
+SE042,Software Engineer,"Kotlin,Spring Boot,Docker,AWS ECS,PostgreSQL",Hyderabad,1000000,1800000,2,6,Gojek,E-Commerce,2024-11-21,naukri,3
+SE043,Software Engineer,"PHP,WordPress,WooCommerce,MySQL,REST API",Bhopal,450000,850000,1,3,IndiaMART,E-Commerce,2024-11-22,naukri,0
+SE044,Software Engineer,"Python,Airflow,Spark,Delta Lake,Databricks",Bengaluru,1400000,2500000,4,8,InMobi,IT,2024-11-22,naukri,5
+SE045,Software Engineer,"Rust,WebAssembly,JavaScript,TypeScript,Node.js",Bengaluru,1600000,2800000,4,9,Polygon,Fintech,2024-11-23,naukri,4
+SE046,Software Engineer,"Java,Elasticsearch,Logstash,Kibana,Kafka",Pune,950000,1700000,3,6,Persistent Systems,IT,2024-11-23,naukri,3
+SE047,Software Engineer,"Swift,SwiftUI,Core ML,ARKit,Combine",Bengaluru,1300000,2300000,3,8,Swiggy,E-Commerce,2024-11-24,naukri,5
+SE048,Software Engineer,"Python,Django,Stripe API,Twilio,AWS",Delhi NCR,900000,1600000,2,5,PolicyBazaar,Fintech,2024-11-24,naukri,3
+SE049,Software Engineer,"Node.js,GraphQL,Prisma,PostgreSQL,GCP",Bengaluru,1100000,2000000,3,6,Unacademy,E-Commerce,2024-11-25,naukri,3
+SE050,Software Engineer,"Java,HBase,Storm,Hadoop,Spark",Hyderabad,1000000,1800000,3,7,Wipro,IT,2024-11-25,naukri,2
+SE051,Software Engineer,"Python,Langchain,RAG,Vector DB,GPT-4",Bengaluru,1700000,3000000,3,8,Sarvam AI,AI/ML,2024-11-26,naukri,10
+SE052,Software Engineer,"C#,Unity,AR/VR,ShaderLab,Photon",Hyderabad,900000,1600000,2,6,Accenture,IT,2024-11-26,naukri,3
+SE053,Software Engineer,"TypeScript,Next.js,Supabase,Tailwind,Vercel",Bengaluru,1100000,2000000,2,5,Cred,Fintech,2024-11-27,naukri,4
+SE054,Software Engineer,"Python,Pandas,NumPy,Scikit-learn,Flask",Bengaluru,1000000,1800000,2,6,Practo,Healthcare,2024-11-27,naukri,6
+SE055,Software Engineer,"Java,Micronaut,GraalVM,Kubernetes,GCP",Hyderabad,1200000,2200000,3,7,Google,IT,2024-11-28,naukri,4
+SE056,Software Engineer,"Node.js,NestJS,TypeORM,MySQL,AWS",Jaipur,650000,1200000,1,4,WPP,IT,2024-11-28,naukri,2
+SE057,Software Engineer,"Python,Celery,Redis,Django,Postgres",Mumbai,950000,1700000,2,6,Cred,Fintech,2024-11-29,naukri,3
+SE058,Software Engineer,"Go,GraphQL,Cockroach DB,Temporal,Kubernetes",Bengaluru,1600000,2800000,5,10,Juspay,Fintech,2024-11-29,naukri,4
+SE059,Software Engineer,"React,TypeScript,Storybook,Jest,Figma",Delhi NCR,900000,1600000,2,5,OYO,E-Commerce,2024-11-30,naukri,2
+SE060,Software Engineer,"Python,Streamlit,LLM,Prompt Engineering,LangChain",Bengaluru,1400000,2600000,3,7,Mihup,AI/ML,2024-11-30,naukri,10
